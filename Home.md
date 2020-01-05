@@ -2,9 +2,35 @@ This wiki page shows simple examples of custom FTC 'myBlocks' made with Liz Loon
 
 These early examples show basic functionality that could be accomplished with a Function using existing Blocks.  For that reason a team would not use these samples.  Much better to remain in Blocks where the function can easily be viewed and edited by all team members.
 
-The standalone methods (myBlocks) are housed in a single Java class created with OnBot Java, with 1/10 build time vs. Android Studio.  See Code tab above.  The myBlocks shown below are all tested and working fine (Moto G 2nd Gen, REV Expansion Hub).
-
 Next steps: develop myBlocks that expand the capability of standard Blocks, closer to what Java can offer.
+
+
+Notes:
+A. The standalone methods (myBlocks) are housed in a single Java class created with OnBot Java, with 1/10 build time vs. Android Studio.  See Code tab above.
+
+B. The myBlocks shown below are all tested and working fine (Moto G 2nd Gen, REV Expansion Hub).
+
+C. At Noah Andrews' suggestion, Liz Looney added 4 special parameter types: OpMode, LinearOpMode, Telemetry and HardwareMap.  The current version (12-20-19 commit) provides/allows 3 ways to access these special types.  All are tested and work fine, seem to be equivalent but perhaps there would be differences in real/complex team packages.
+
+1. As described in the README, state each parameter in the method signature.  In the worst case, this makes 4 sockets on the Block, or 6 sockets if gamepad1 and gamepad2 are added.  That's a physically large block, with sockets that seem (to the user) to have no purpose.  Example is shown below.
+2. Declare the parameters (not OpMode and LinearOpMode) outside the method, assign them inside the method.  This reduces the Block to 1 socket.
+<p align="center">[[/images/0003-smallerBlock-header.png|smaller Block]]<p>
+3. Bring everything inside the method.  Still just 1 socket.
+<p align="center">[[/images/0004-smallBlock-header.png|small Block]]<p>
+
+Is it possible to just give every myBlock all 6 of these parameters, without needing sockets or user instantiations?  Blocks programmers basically expect these to be available anyway.  What are the trade-offs (and goals)?
+
+D. Similarly, hardware mapping must be done Java-style, inside each method using a device.  Can this be included?  See wiggleServo example below.
+
+E. Is it possible to pre-program an in-Block comment (blue question mark icon), to serve as parameter instructions and other user documentation?
+
+F. If a method's interface was changed in OBJ, must 'Build Everything', then close and re-open Blocks, replace the changed Block.  Otherwise OK to just re-run (INIT) the OpMode from the DS phone, even if not opened or saved in Blocks.  Allows super fast testing of minor edits.
+
+G. Program-wide impact: Experienced teams can help new teams in a more direct way (beyond linking to their Java library).  Internal team impact: that 'solo' Java learner can support 'majority' Blocks students; all now contributing.
+
+H: The FTC world may ultimately benefit from a curated repo (Blocks Store) for tested, well documented myBlocks.
+
+<p><i>Testing corrections and comments to westsiderobotics@verizon.net</i><p>
 
 ***
 <p align="center">[[/images/0010-Hello-World.png|Hello World]]<p>
