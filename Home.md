@@ -2,6 +2,8 @@ This wiki page shows simple examples of custom FTC 'myBlocks' made with Liz Loon
 
 These early examples show basic functionality that could be accomplished with a Function using existing Blocks.  For that reason a team would not use these samples.  Much better to remain in Blocks where the function can easily be viewed and edited by all team members.
 
+The standalone methods (myBlocks) are housed in a single Java class created with OnBot Java, with 1/10 build time vs. Android Studio.  See Code tab above.
+
 Next steps: develop myBlocks that expand the capability of standard Blocks, closer to what Java can offer.
 
 ***
@@ -11,5 +13,11 @@ Next steps: develop myBlocks that expand the capability of standard Blocks, clos
 ***
 
 <p align="center">[[/images/0020-inchesToCounts.png|Inches to Counts]]<p>
+
+<p align="center">[[/images/0022-inchesToCounts-setPosition.png|Inches to Counts - setPosition]]<p>
+
+***
+
+<p align="center">[[/images/0030-sayLocation.png|sayLocation]]<p>
 
 
