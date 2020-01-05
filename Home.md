@@ -8,13 +8,17 @@ Next steps: develop myBlocks that expand the capability of standard Blocks, clos
 
 ***
 <p align="center">[[/images/0010-Hello-World.png|Hello World]]<p>
+
 ***
 <p align="center">[[/images/0020-inchesToCounts.png|Inches to Counts]]<p>
 <p align="center">[[/images/0022-inchesToCounts-setPosition.png|Inches to Counts - setPosition]]<p>
+
 ***
 <p align="center">[[/images/0030-sayLocation.png|say Location]]<p>
+
 ***
 <p align="center">[[/images/0040-wiggleServo-loop.png|wiggle Servo - loop]]<p>
+
 ***
 <p align="center">[[/images/0045-displayRuntime-loop.png|display Runtime - loop]]<p>
 
