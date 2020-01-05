@@ -14,8 +14,10 @@ B. The myBlocks shown below are all tested and working fine (Moto G 2nd Gen, REV
 C. At Noah Andrews' suggestion, Liz Looney added 4 special parameter types: OpMode, LinearOpMode, Telemetry and HardwareMap.  The current version (12-20-19 commit) provides/allows 3 ways to access these special types.  All are tested, seem to be equivalent but perhaps there would be differences in real/complex team packages.
 
 1. As described in the README, state each parameter in the method signature.  In the worst case, this makes 4 sockets on the myBlock, or 6 sockets if gamepad1 and gamepad2 are added.  That's a physically large block, with sockets that seem (to the user) to have no purpose.  See largeBlock example below.
+
 2. Declare the parameters (not OpMode and LinearOpMode) outside the method, assign them inside the method.  This reduces the myBlock to 1 socket.
-<p align="center">[[/images/0003-smallerBlock-header.png|smaller Block]]<p>
+<p align="center">[[/images/0003-smallerBlock-header.png|smaller Block]]
+
 3. Bring everything inside the method.  Still just 1 socket.  See smallBlock example below.
 <p align="center">[[/images/0004-smallBlock-header.png|small Block]]<p>
 
