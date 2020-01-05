@@ -5,7 +5,7 @@ These early examples show basic functionality that could be accomplished with a 
 Next steps: develop myBlocks that expand the capability of standard Blocks, closer to what Java can offer.
 
 
-# Notes:
+# Notes
 
 A. The standalone methods (myBlocks) are housed in a single Java class created with OnBot Java, with 1/10 build time vs. Android Studio.  See Code tab above.
 
