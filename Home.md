@@ -27,13 +27,17 @@ D. Similarly, hardware mapping must be itemized Java-style, inside each method t
 
 E. Is it possible to pre-program an in-Block comment (blue question mark icon), to serve as parameter instructions and other user documentation?
 
-F. If a method's interface **was** edited/changed in OBJ, must 'Build Everything', then close and re-open Blocks, replace the changed myBlock.  Otherwise (method interface **not** changed) OK to just re-run (INIT) the OpMode from the DS phone, even if not opened or saved in Blocks; allows super fast testing of minor edits.
+F. Regarding regular parameters, the purple body of a myBlock now displays their **type**, but not their **name**.  Can the name be displayed, and the type stated or indicated?  It would be picked up from the method signature.  This would help the user understand how to use the myBlock, along with any documentation that might be supplied through the question-mark icon or other means.  Perhaps an available tooltip for each socket?  Here's a sample mock-up with a color scheme consistent with existing Blocks:
 
-G. Internal team impact: that 'solo' Java learner can support 'majority' Blocks students; all now contributing.  No sulker or left-outs.
+<p align="center">[[/images/0005-omniBlock.png|omniBlock mock-up]]<p>
 
-H. Program-wide impact: Experienced teams can help new teams in a more direct way, beyond "sharing" a link to their Java library.
+G. If a method's interface **was** edited/changed in OBJ, must 'Build Everythig', then close and re-open Blocks, replace the changed myBlock.  Otherwise (method interface **not** changed) OK to just re-run (INIT) the OpMode from the DS phone, even if not opened or saved in Blocks; allows super fast testing of minor edits.
 
-I. The FTC world may ultimately benefit from a curated repo (Blocks Store) for tested, well documented myBlocks.
+H. Internal team impact: that 'solo' Java learner can support 'majority' Blocks students; all now contributing.  No sulker or left-outs.
+
+I. Program-wide impact: Experienced teams can help new teams in a more direct way, beyond "sharing" a link to their Java library.
+
+J. The FTC community might ultimately benefit from a curated repo (Blocks Store) for tested, well documented myBlocks.
 
 <p><i>Testing corrections and comments to westsiderobotics@verizon.net</i><p>
 
