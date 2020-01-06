@@ -8,7 +8,7 @@ Next phase: develop myBlocks that **expand** the capability of standard Blocks.
 
 A. The standalone methods (myBlocks) are housed in a single Java class created with OnBot Java, with 1/10 build time vs. Android Studio.  See Code tab above.
 
-B. The myBlocks [shown below](https://github.com/WestsideRobotics/FTC-myBlocks/wiki/Home/_edit#notes) are all tested and working fine (Moto G 2nd Gen, REV Expansion Hub).
+B. The myBlocks [shown below](https://github.com/WestsideRobotics/FTC-myBlocks/wiki#simple-examples) are all tested and working fine (Moto G 2nd Gen, REV Expansion Hub).
 
 C. Is it possible to pre-program an in-Block comment (blue question mark icon), to serve as parameter instructions and other user documentation?
 
