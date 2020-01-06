@@ -1,8 +1,8 @@
 This wiki page shows simple examples of custom FTC 'myBlocks' made with Liz Looney's [PR #1859](https://github.com/FIRST-Tech-Challenge/ftc_sdk/pull/1859).
 
-These early examples show basic functionality that could be accomplished with a Function using existing Blocks.  For that reason a team would not use these samples.  Much better to remain in Blocks where the function can easily be viewed and edited by all team members.
+These early examples show basic functionality that could be accomplished with a Function using existing Blocks.  For that reason a team would likely **not** use these samples, instead staying with regular Blocks Functions that can easily be viewed and edited by all team members.
 
-Next steps: develop myBlocks that expand the capability of standard Blocks, closer to what Java can offer.
+Next phase: develop myBlocks that **expand** the capability of standard Blocks.
 
 
 # Notes
