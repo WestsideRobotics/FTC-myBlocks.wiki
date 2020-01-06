@@ -4,34 +4,33 @@ These early examples show basic functionality that could be accomplished with a 
 
 Next phase: develop myBlocks that **expand** the capability of standard Blocks.
 
-
 # Notes
 
 A. The standalone methods (myBlocks) are housed in a single Java class created with OnBot Java, with 1/10 build time vs. Android Studio.  See Code tab above.
 
-B. The myBlocks shown below are all tested and working fine (Moto G 2nd Gen, REV Expansion Hub).
+B. The myBlocks [shown below](https://github.com/WestsideRobotics/FTC-myBlocks/wiki/Home/_edit#notes) are all tested and working fine (Moto G 2nd Gen, REV Expansion Hub).
 
-C. At Noah Andrews' suggestion, Liz Looney added 4 special parameter types: OpMode, LinearOpMode, Telemetry and HardwareMap.  The current version (12-20-19 commit) provides/allows at least 3 ways to access these special types.  All are tested, seem to be equivalent but perhaps there would be differences in real/complex team packages.
+C. Is it possible to pre-program an in-Block comment (blue question mark icon), to serve as parameter instructions and other user documentation?
 
-1. As described in the README, state each parameter in the method signature.  In the worst case, this makes 4 sockets on the myBlock, or 6 sockets if gamepad1 and gamepad2 are added.  That's a physically large block, with pre-filled sockets that seem (to the user) to have no purpose.  See largeBlock example below.
+D. Regarding regular parameters, the purple body of a myBlock now displays their **type**, but not their **name**.  Can the name be displayed, and the type stated or indicated?  It would be picked up from the method signature.  This would help the user understand how to use the myBlock, along with any documentation that might be supplied through the question-mark icon or other means.  Perhaps an available tooltip for each socket?  Here's a sample mock-up with a color scheme consistent with existing Blocks:
 
-2. Declare the parameters (not OpMode and LinearOpMode) outside the method, assign them inside the method.  This reduces the myBlock to 1 socket.
+<p align="center">[[/images/0006-omniBlock.png|omniBlock mock-up]]<p>
+
+E. At Noah Andrews' suggestion, Liz Looney added 4 special parameter types: OpMode, LinearOpMode, Telemetry and HardwareMap.  The current version (12-20-19 commit) provides/allows at least <u>3 ways</u> to access these special types.  All are tested, seem to be equivalent but perhaps there would be differences in real/complex team packages.
+
+1. As described in the README, state each parameter **in the method signature**.  In the worst case, this makes 4 sockets on the myBlock, or 6 sockets if gamepad1 and gamepad2 are added.  That's a physically large block, with pre-filled sockets that seem (to the user) to have no purpose.  See largeBlock example below.
+
+2. Declare the parameters (not OpMode and LinearOpMode) **outside** the method, assign them inside the method.  This reduces the myBlock to 1 socket.
 <p align="center">[[/images/0003-smallerBlock-header.png|smaller Block]]
 
-3. Bring everything inside the method.  Still just 1 socket.  See smallBlock example below.
+3. Bring everything **inside** the method.  Still just 1 socket.  See smallBlock example below.
 <p align="center">[[/images/0004-smallBlock-header.png|small Block]]<p>
 
 Is it possible to just give every myBlock all 6 of these parameters, without needing sockets or user instantiations?  Blocks programmers basically expect these to be available anyway.  What are the trade-offs (and goals)?
 
-D. Similarly, hardware mapping must be itemized Java-style, inside each method that uses a device.  Can this be included?  See wiggleServo example below.
+F. Similarly, hardware mapping must be itemized Java-style, inside each method that uses a device.  Can this be included?  See wiggleServo example below.
 
-E. Is it possible to pre-program an in-Block comment (blue question mark icon), to serve as parameter instructions and other user documentation?
-
-F. Regarding regular parameters, the purple body of a myBlock now displays their **type**, but not their **name**.  Can the name be displayed, and the type stated or indicated?  It would be picked up from the method signature.  This would help the user understand how to use the myBlock, along with any documentation that might be supplied through the question-mark icon or other means.  Perhaps an available tooltip for each socket?  Here's a sample mock-up with a color scheme consistent with existing Blocks:
-
-<p align="center">[[/images/0005-omniBlock.png|omniBlock mock-up]]<p>
-
-G. If a method's interface **was** edited/changed in OBJ, must 'Build Everythig', then close and re-open Blocks, replace the changed myBlock.  Otherwise (method interface **not** changed) OK to just re-run (INIT) the OpMode from the DS phone, even if not opened or saved in Blocks; allows super fast testing of minor edits.
+G. Side note re. editing: If a method's interface **was** changed in OBJ, must 'Build Everything', then close and re-open Blocks, replace the changed myBlock.  Otherwise (method interface **not** changed) OK to just re-run (INIT) the OpMode from the DS phone, even if not opened or saved in Blocks; allows super fast testing of minor edits.
 
 H. Internal team impact: that 'solo' Java learner can support 'majority' Blocks students; all now contributing.  No sulker or left-outs.
 
