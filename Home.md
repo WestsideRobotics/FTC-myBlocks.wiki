@@ -69,6 +69,22 @@ J. The FTC community might ultimately benefit from a curated repo (Blocks Store)
 ***
 <p align="center">[[/images/0080-stopwatchB-loop.png|stopwatch B - loop]]<p>
 
+# Real Example - Skystone Field Navigation with Vuforia
+
+Besides the popular task of locating the Skystone, a broader use of Vuforia is to navigate all over the game field using the 8 perimeter images and 4 Skybridge images.  The FTC Sample Op Modes for webcam contain a small bug: **headings originate along the -Y axis instead of +X**.  This deviates from the standard [FTC axis system](https://github.com/FIRST-Tech-Challenge/SkyStone/wiki/Vuforia-for-Blocks#testing-the-op-mode) and the regular (RC camera) Vuforia sample Op Modes. The difference exists for the Java and Blocks versions of the sample Op Modes.
+
+In November 2019 this was reported in an [FTC Forum post](https://ftcforum.firstinspires.org/forum/first-tech-challenge-community-forum-this-is-an-open-forum/teams-helping-teams-programming/76847-question-on-vuforia-navigation), and submitted as an [FTC SDK issue](https://github.com/FIRST-Tech-Challenge/ftc_sdk/issues/1836).
+
+Part of a Java-only solution was later [posted at the FTC Forum](https://ftcforum.firstinspires.org/forum/first-tech-challenge-community-forum-this-is-an-open-forum/teams-helping-teams-programming/76847-question-on-vuforia-navigation#post77229).  The posted section of code uses a significantly different transformation method that avoids using a certain (suspected faulty) matrix. That Java code **could not be converted into Blocks**; several key Vuforia-related elements simply didn't exist in Blocks.  I chose this as a "real" exercise to implement the new myBlocks.  Namely, to create a myBlock of the FTC Sample Op Mode for webcam, edited with the posted solution to correct the heading error.
+
+It works well.  The combined Java code is posted here.  The Block itself doesn't look very exciting:
+
+<p align="center">[[/images/0100-webcamNav-v02.png|webcam navigation]]<p>
+
+When placed in the INIT section of an Op Mode, this Block initializes Vuforia, enables the Camera Stream, and provides telemetry of the camera's location on the FTC game field (when a target image is visible).  The Z-angle headings correctly originate along the -X axis.
+
+Note: teams wouldn't bother to develop this particular Block, since there's an [easy workaround](https://ftcforum.firstinspires.org/forum/first-tech-challenge-community-forum-this-is-an-open-forum/teams-helping-teams-programming/76847-question-on-vuforia-navigation?p=81343#post81343).  But it demonstrated the potential of FTC myBlocks.
+
 
 <p><i>Testing corrections and comments to westsiderobotics@verizon.net</i><p>
 
