@@ -81,7 +81,7 @@ I got it running first in Android Studio.  The combined Java code is posted [her
 
 <p align="center">[[/images/0100-webcamNav-v02.png|webcam navigation]]<p>
 
-When placed in the INIT section of a blank Op Mode, this myBlock initializes Vuforia, enables the Camera Stream, and provides telemetry of the camera's location on the FTC game field (when a target image is visible).  The Z-angle headings correctly originate along the +X axis.
+When placed in the INIT section of a blank Op Mode, this myBlock initializes Vuforia, enables the Camera Stream, and provides telemetry of the robot's location on the FTC game field (when a target image is visible).  The Z-angle headings correctly originate along the +X axis.
 
 Note: teams wouldn't bother to develop this particular Block, since there's an [easy workaround](https://ftcforum.firstinspires.org/forum/first-tech-challenge-community-forum-this-is-an-open-forum/teams-helping-teams-programming/76847-question-on-vuforia-navigation?p=81343#post81343).  But this exercise demonstrated the potential of FTC myBlocks, to do tasks previously not available with standard Blocks.
 
