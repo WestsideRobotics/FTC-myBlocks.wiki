@@ -1,14 +1,14 @@
-This wiki page shows simple examples of custom FTC 'myBlocks' made with Liz Looney's [PR #1859](https://github.com/FIRST-Tech-Challenge/ftc_sdk/pull/1859).
+This wiki page shows examples of custom FTC 'myBlocks' made with Liz Looney's [PR #1859](https://github.com/FIRST-Tech-Challenge/ftc_sdk/pull/1859).
 
-These early examples show basic functionality that could be accomplished with a Function using existing Blocks.  For that reason a team would likely **not** use these samples, instead staying with regular Blocks Functions that can easily be viewed and edited by all team members.
+After some Notes, the [second section](https://github.com/WestsideRobotics/FTC-myBlocks/wiki#simple-examples) below shows simple example myBlocks with functionality that could be accomplished with a Function using existing Blocks.  For that reason a team would likely **not** use these samples, instead staying with regular Blocks Functions that can easily be viewed and edited by all team members.
 
-Next phase: develop myBlocks that **expand** the capability of standard Blocks.
+The [third section](https://github.com/WestsideRobotics/FTC-myBlocks/wiki#real-example---skystone-field-navigation-with-vuforia) shows a more complex example myBlock that **expands** the capability of standard Blocks.
 
 # Notes
 
 A. The standalone methods (myBlocks) are housed in a single Java class created with OnBot Java, with 1/10 build time vs. Android Studio.  See Code tab above.
 
-B. The myBlocks [shown below](https://github.com/WestsideRobotics/FTC-myBlocks/wiki#simple-examples) are all tested and working fine (Moto G 2nd Gen, REV Expansion Hub).
+B. The myBlocks shown below are all tested and working fine (Moto G 2nd Gen, REV Expansion Hub).
 
 C. Is it possible to pre-program an in-Block comment (blue question mark icon), to serve as parameter instructions and other user documentation?
 
