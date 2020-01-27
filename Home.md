@@ -85,11 +85,11 @@ When placed in the INIT section of a blank Op Mode, this myBlock initializes Vuf
 
 Note: teams wouldn't bother to develop this particular Block, since there's an [easy workaround](https://ftcforum.firstinspires.org/forum/first-tech-challenge-community-forum-this-is-an-open-forum/teams-helping-teams-programming/76847-question-on-vuforia-navigation?p=81343#post81343).  But this exercise demonstrated the potential of FTC myBlocks, to do tasks previously not available with standard Blocks.
 
-Next: test that code in OnBot Java.
+1-26-2020 update: Simply copying the Android Studio code into OnBot Java, the Op Mode built cleanly and ran correctly.  No edits needed, except of course the class name to match the Op Mode.  So, providing any team with that Java code as a text file, along with the RC APK, would allow them to enter their Vuforia key, 'Build Everything', and immediately have a working myBlock with correct webcam navigation.
 
-1-26-2020 Next next: myBlock to access robot [battery voltage](https://github.com/FIRST-Tech-Challenge/SkyStone/issues/6).
+Next: myBlock to access robot [battery voltage](https://github.com/FIRST-Tech-Challenge/SkyStone/issues/6).
 
-1-26-2020 Next^3: myBlock to access a motor's [current speed](https://github.com/FIRST-Tech-Challenge/SkyStone/issues/205).
+Next next: myBlock to access a motor's [current speed](https://github.com/FIRST-Tech-Challenge/SkyStone/issues/205).
 
 <p><i>Testing corrections and comments to westsiderobotics@verizon.net</i><p>
 
