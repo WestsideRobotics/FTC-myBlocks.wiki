@@ -16,7 +16,7 @@ D. Regarding regular parameters, the purple body of a myBlock now displays their
 
 <p align="center">[[/images/0006-omniBlock.png|omniBlock mock-up]]<p>
 
-E. At Noah Andrews' [suggestion](https://github.com/FIRST-Tech-Challenge/ftc_sdk/pull/1859#issuecomment-560432757), Liz Looney added 4 special parameter types: OpMode, LinearOpMode, Telemetry and HardwareMap.  The current version (12-20-19 commit) provides/allows at least <u>3 ways</u> to access these special types.  All are tested, seem to be equivalent but perhaps there would be differences in real/complex team packages.
+E. Liz later added 4 special parameter types: OpMode, LinearOpMode, Telemetry and HardwareMap.  The current version (12-20-19 commit) provides/allows at least <u>3 ways</u> to access these special types.  All are tested, seem to be equivalent but perhaps there would be differences in real/complex team packages.
 
 1. As described in the README, state each parameter **in the method signature**.  In the worst case, this makes 4 sockets on the myBlock, or 6 sockets if gamepad1 and gamepad2 are added.  That's a physically large block, with pre-filled sockets that seem (to the user) to have no purpose.  See largeBlock example below.
 
