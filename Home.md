@@ -91,5 +91,7 @@ Next: myBlock to access robot [battery voltage](https://github.com/FIRST-Tech-Ch
 
 Next next: myBlock to access a motor's [current speed](https://github.com/FIRST-Tech-Challenge/SkyStone/issues/205).
 
+Next^3: myBlock to set a variable from the gamepad.  Note: can be done with regular Blocks.
+
 <p><i>Testing corrections and comments to westsiderobotics@verizon.net</i><p>
 
