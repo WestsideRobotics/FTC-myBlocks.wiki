@@ -2,7 +2,7 @@ This wiki page shows examples of custom FTC 'myBlocks' made with Liz Looney's [P
 
 After some Notes, the [second section](https://github.com/WestsideRobotics/FTC-myBlocks/wiki#simple-examples) below shows simple example myBlocks with functionality that could be accomplished with a Function using existing Blocks.  For that reason a team would likely **not** use these samples, instead staying with regular Blocks Functions that can easily be viewed and edited by all team members.
 
-The [third section](https://github.com/WestsideRobotics/FTC-myBlocks/wiki#real-example---skystone-field-navigation-with-vuforia) shows a more complex example myBlock that **expands** the capability of standard Blocks.
+The [third section](https://github.com/WestsideRobotics/FTC-myBlocks/wiki#real-example---skystone-field-navigation-with-vuforia) starts with a more complex example myBlock that **expands** the capability of standard Blocks.
 
 # Notes
 
@@ -69,7 +69,7 @@ J. The FTC community might ultimately benefit from a curated repo (Blocks Store)
 ***
 <p align="center">[[/images/0080-stopwatchB-loop.png|stopwatch B - loop]]<p>
 
-# Real Example - Skystone Field Navigation with Vuforia
+# Real Example #1 - Skystone Field Navigation with Vuforia
 
 Besides the popular task of locating the Skystone, a broader use of Vuforia is to navigate all over the game field using the 8 perimeter images and 4 Skybridge images.  The FTC sample Op Modes for webcam contain a small bug: **headings originate along the -Y axis instead of +X**.  This deviates from the standard [FTC axis system](https://github.com/FIRST-Tech-Challenge/SkyStone/wiki/Vuforia-for-Blocks#testing-the-op-mode) and the regular (RC camera) Vuforia sample Op Modes. The difference exists for the Java <u>and</u> Blocks versions of the sample Op Modes.
 
@@ -87,11 +87,17 @@ Note: teams wouldn't bother to develop this particular Block, since there's an [
 
 1-26-2020 update: Simply copying the Android Studio code into OnBot Java, the Op Mode built cleanly and ran correctly.  No edits needed, except of course the class name to match the Op Mode.  So, providing any team with that Java code as a text file, along with the RC APK, would allow them to enter their Vuforia key, 'Build Everything', and immediately have a working myBlock with correct webcam navigation.
 
-Next: myBlock to access robot [battery voltage](https://github.com/FIRST-Tech-Challenge/SkyStone/issues/6).
+# Real Example #2 - Robot Battery Voltage
 
-Next next: myBlock to access a motor's [speed](https://github.com/FIRST-Tech-Challenge/SkyStone/issues/205).
+This was inspired by a discussion on accessing robot [battery voltage](https://github.com/FIRST-Tech-Challenge/SkyStone/issues/6), not currently available with standard Blocks.  Thanks to @vwestin and @AlecHub.
 
-Next^3: myBlock to set a variable from the gamepad.  Note: can be done with regular Blocks.
+<p align="center">[[/images/0150-batteryVoltage.png|battery voltage]]<p>
+
+
+
+Next: myBlock to access a motor's [speed](https://github.com/FIRST-Tech-Challenge/SkyStone/issues/205).
+
+Next next: myBlock to set a variable from the gamepad.  Note: can be done with regular Blocks.
 
 <p><i>Testing corrections and comments to westsiderobotics@verizon.net</i><p>
 
