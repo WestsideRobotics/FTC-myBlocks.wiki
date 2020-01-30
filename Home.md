@@ -77,7 +77,7 @@ In November 2019 this was reported in an [FTC Forum post](https://ftcforum.first
 
 Part of a Java-only solution was later [posted to that Forum thread](https://ftcforum.firstinspires.org/forum/first-tech-challenge-community-forum-this-is-an-open-forum/teams-helping-teams-programming/76847-question-on-vuforia-navigation#post77229).  The posted section of code uses a significantly different transformation method that avoids using a certain (suspected faulty) matrix. That Java code **could not be converted into Blocks**; several key Vuforia-related elements simply didn't exist in Blocks.  I chose this as a "real" exercise to implement the new myBlocks.  Namely, to create a myBlock of the FTC sample Op Mode for webcam, edited with the posted solution to correct the heading error.
 
-I got it running first in Android Studio.  The combined Java code is posted [here](https://github.com/WestsideRobotics/FTC-myBlocks/blob/master/myVuforiaNavWebcamAS_v02.java); simply add that file to the TeamCode folder, insert a Vuforia key, and build the APK.  The myBlock itself doesn't look very exciting:
+I got it running first in Android Studio.  The combined Java code is [posted here](https://github.com/WestsideRobotics/FTC-myBlocks/blob/master/myVuforiaNavWebcamAS_v02.java); simply add that file to the TeamCode folder, insert a Vuforia key, and build the APK.  The myBlock itself doesn't look very exciting:
 
 <p align="center">[[/images/0100-webcamNav-v02.png|webcam navigation]]<p>
 
@@ -93,7 +93,7 @@ This myBlock was inspired by a discussion on accessing robot [battery voltage](h
 
 <p align="center">[[/images/0150-batteryVoltage.png|battery voltage]]<p>
 
-Unlike the previous Example #1, the Java coding of this myBlock was originated and tested entirely in OnBot Java.  Android Studio was not needed for a first draft.
+Unlike the previous Example #1, the Java code ([posted here](https://github.com/WestsideRobotics/FTC-myBlocks/blob/master/MyBlock_batteryVoltage_v03_OBJ.java)) of this myBlock was originated and tested entirely in OnBot Java.  Android Studio was not needed for a first draft.
 
 
 ***
