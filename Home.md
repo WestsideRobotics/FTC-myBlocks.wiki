@@ -93,6 +93,10 @@ This was inspired by a discussion on accessing robot [battery voltage](https://g
 
 <p align="center">[[/images/0150-batteryVoltage.png|battery voltage]]<p>
 
+Unlike the previous Example #1, the Java coding of this myBlock was originated and tested entirely in OnBot Java.  Android Studio was not needed for automatic library inclusion, syntax correction, completion suggestions, etc.
+
+
+***
 
 
 Next: myBlock to access a motor's [speed](https://github.com/FIRST-Tech-Challenge/SkyStone/issues/205).
