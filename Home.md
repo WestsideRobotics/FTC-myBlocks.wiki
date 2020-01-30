@@ -89,11 +89,11 @@ Note: teams wouldn't bother to develop this particular Block, since there's an [
 
 # Real Example #2 - Robot Battery Voltage
 
-This was inspired by a discussion on accessing robot [battery voltage](https://github.com/FIRST-Tech-Challenge/SkyStone/issues/6), not currently available with standard Blocks.  Thanks to @vwestin and @AlecHub.
+This myBlock was inspired by a discussion on accessing robot [battery voltage](https://github.com/FIRST-Tech-Challenge/SkyStone/issues/6), not currently available with standard Blocks.  Thanks to @vwestin and @AlecHub.
 
 <p align="center">[[/images/0150-batteryVoltage.png|battery voltage]]<p>
 
-Unlike the previous Example #1, the Java coding of this myBlock was originated and tested entirely in OnBot Java.  Android Studio was not needed for automatic library inclusion, syntax correction, completion suggestions, etc.
+Unlike the previous Example #1, the Java coding of this myBlock was originated and tested entirely in OnBot Java.  Android Studio was not needed for a first draft.
 
 
 ***
