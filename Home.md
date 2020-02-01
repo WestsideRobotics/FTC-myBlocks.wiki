@@ -2,7 +2,7 @@ This wiki page shows examples of custom FTC 'myBlocks' made with Liz Looney's [P
 
 After some Notes, the [second section](https://github.com/WestsideRobotics/FTC-myBlocks/wiki#simple-examples) below shows simple example myBlocks with functionality that could be accomplished with a Function using existing Blocks.  For that reason a team would likely **not** use these samples, instead staying with regular Blocks Functions that can easily be viewed and edited by all team members.
 
-The [third section](https://github.com/WestsideRobotics/FTC-myBlocks/wiki#real-example---skystone-field-navigation-with-vuforia) starts with a more complex example myBlock that **expands** the capability of standard Blocks.
+The [third section](https://github.com/WestsideRobotics/FTC-myBlocks/wiki#real-example-1---skystone-field-navigation-with-vuforia) starts with a more complex example myBlock that **expands** the capability of standard Blocks.
 
 # Notes
 
@@ -69,6 +69,14 @@ J. The FTC community might ultimately benefit from a curated repo (Blocks Store)
 ***
 <p align="center">[[/images/0080-stopwatchB-loop.png|stopwatch B - loop]]<p>
 
+***
+
+Update: as of Jan. 29, 2020 myBlocks have new optional features: a custom **comment balloon**, a custom **tooltip**, and custom **parameter labels**.
+
+<p align="center">[[/images/0012-BlockWithBenefits_v01.png|myBlock with new features]]<p>
+
+Obviously the two tooltips don't both appear at the same time; each appears with a mouseover. The myBlock tooltip (at left) is custom, the socket tooltip (at right) is auto-generated based on parameter type.
+
 # Real Example #1 - Skystone Field Navigation with Vuforia
 
 Besides the popular task of locating the Skystone, a broader use of Vuforia is to navigate all over the game field using the 8 perimeter images and 4 Skybridge images.  The FTC sample Op Modes for webcam contain a small bug: **headings originate along the -Y axis instead of +X**.  This deviates from the standard [FTC axis system](https://github.com/FIRST-Tech-Challenge/SkyStone/wiki/Vuforia-for-Blocks#testing-the-op-mode) and the regular (RC camera) Vuforia sample Op Modes. The difference exists for the Java <u>and</u> Blocks versions of the sample Op Modes.
@@ -87,7 +95,7 @@ Note: teams wouldn't bother to develop this particular Block, since there's an [
 
 1-26-2020 update: Simply copying the Android Studio code into OnBot Java, the Op Mode built cleanly and ran correctly.  No edits needed, except of course the class name to match the Op Mode.  So, providing any team with that Java code as a text file, along with the RC APK, would allow them to enter their Vuforia key, 'Build Everything', and immediately have a working myBlock with correct webcam navigation.
 
-# Real Example #2 - Robot Battery Voltage
+# Real Example #2a - Robot Battery Voltage
 
 This myBlock was inspired by a discussion on accessing robot [battery voltage](https://github.com/FIRST-Tech-Challenge/SkyStone/issues/6), not currently available with standard Blocks.  Thanks to @vwestin and @AlecHub.
 
@@ -95,9 +103,17 @@ This myBlock was inspired by a discussion on accessing robot [battery voltage](h
 
 Unlike the previous Example #1, the Java code ([posted here](https://github.com/WestsideRobotics/FTC-myBlocks/blob/master/MyBlock_batteryVoltage_v03_OBJ.java)) of this myBlock was originated and tested entirely in OnBot Java.  Android Studio was not needed for a first draft.
 
+# Real Example #2b - Robot Battery Voltage, with parameters
+
+As noted above, myBlocks now have valuable optional features: a custom **comment balloon**, a custom **tooltip**, and custom **parameter labels**.  This example #2b re-works the above getVoltage() method with streamlined code and a demonstration of the new features.
+
+<p align="center">[[/images/0160-batteryVoltage-v2.png|battery voltage v2]]<p>
+
+The parameters here are not functional.  They simply demonstrate the range of types (numeric, text and Boolean), and the ability to display a parameter label that's different than the actual parameter name in the method's signature.
+
+As with the previous Example #2a, this myBlock's Java code ([posted here](https://github.com/WestsideRobotics/FTC-myBlocks/blob/master/MyBlock_batteryVoltage_v04_OBJ.java)) was developed entirely in OnBot Java.  This is encouraging for FTC robotics programs not using Android Studio, for reasons including inability to install software on school computers.
 
 ***
-
 
 Next: myBlock to access a motor's [speed](https://github.com/FIRST-Tech-Challenge/SkyStone/issues/205).
 
