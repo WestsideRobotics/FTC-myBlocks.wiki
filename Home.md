@@ -105,11 +105,29 @@ Unlike the previous Example #1, the Java code ([posted here](https://github.com/
 
 # Real Example #2b - Robot Battery Voltage, with parameters
 
-As noted above, myBlocks now have valuable optional features: a custom **comment balloon**, a custom **tooltip**, and custom **parameter labels**.  This example #2b re-works the above getVoltage() method with streamlined code and a demonstration of the new features.
+As of Jan. 29 2020, myBlocks now have valuable optional features: a custom **comment balloon**, a custom **tooltip**, and custom **parameter labels**.  This example #2b re-works the above getVoltage() method with streamlined code and a demonstration of the new features.
 
-<p align="center">[[/images/0160-batteryVoltage-v2.png|battery voltage v2]]<p>
+<p align="center">[[/images/0160-batteryVoltage_v4.png|battery voltage v4]]<p>
 
-The parameters here are not functional.  They simply demonstrate the range of types (numeric, text and Boolean), and the ability to display a parameter label that's different than the actual parameter name in the method's signature.
+Creation of a myBlock is now done with the annotation **@ExportToBlocks** immediately preceding the method.  The optional new features may be listed in parentheses as shown above.
+
+For myBlock publication, the **Java class** name can be short and generic such as MyBlocks or Utilities.  It would contain many or all myBlocks to be available in an Op Mode, not just one myBlock per this example #2b.
+
+As shown above, the myBlocks Java class can extend a convenient new class called **BlocksOpModeCompanion**.  Do this if any of the Java methods will use these objects: OpMode, LinearOpMode, hardwareMap, telemetry, gamepad1, or gamepad2.  (They probably will!)  Otherwise they can be declared manually in each method, as shown above in [Simple Examples](https://github.com/WestsideRobotics/FTC-myBlocks/wiki#simple-examples).
+
+After editing (and "Build") in Java, the using Op Mode must be **re-opened** from the Blocks menu.  Replace the old myBlock with the edited version.
+
+In this example #2b the parameters are not functional.  They simply demonstrate the range of types (numeric, text and Boolean), and the ability to display a **parameter label** that's different than the actual parameter name in the method's signature.
+
+Obviously the four **tooltips** don't all appear at the same time; each appears with a mouseover. The myBlock tooltip (at lower left) is custom, the socket tooltips (at right) are auto-generated based on parameter type.
+
+Other notes on annotations:
+* The optional annotation features may appear in **any order**, separated by commas.
+* A comment and tooltip must each be entered on a **single line**, no line breaks.  The long comment text shown above is 'rolled over' only for display here.
+* The comment text **can be edited** in the Blocks Op Mode.
+* As shown above, the syntax for multiple parameters is: parameterLabels {"labelOne", "labelTwo"}.  Line breaks may be used between labels.  For a **single** parameter, this also works: parameterLabels = "sampleParameter".
+* Parameter labels do **not** need to match the actual parameter names.
+* If the **number** of parameter labels does not match the actual number of parameters, **all** custom label(s) will be ignored. Instead the myBlock will show the default label, the **parameter type**.
 
 As with the previous Example #2a, this myBlock's Java code ([posted here](https://github.com/WestsideRobotics/FTC-myBlocks/blob/master/MyBlock_batteryVoltage_v04_OBJ.java)) was developed entirely in OnBot Java.  This is encouraging for FTC robotics programs not using Android Studio, for reasons including inability to install software on school computers.
 
