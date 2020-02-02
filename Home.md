@@ -133,7 +133,7 @@ As with the previous Example #2a, this myBlock's Java code ([posted here](https:
 
 ***
 
-Next: myBlock to access a motor's [speed](https://github.com/FIRST-Tech-Challenge/SkyStone/issues/205).
+Next: test myBlock inputs and outputs.
 
 Next next: myBlock to set a variable from the gamepad.  Note: can be done with regular Blocks.
 
