@@ -125,7 +125,7 @@ Other notes on annotations:
 * The optional annotation features may appear in **any order**, separated by commas.
 * A comment and tooltip must each be entered on a **single line**, no line breaks.  The long comment text shown above is 'rolled over' only for display here.
 * The comment text **can be edited** in the Blocks Op Mode.
-* As shown above, the syntax for multiple parameters is: parameterLabels {"labelOne", "labelTwo"}.  Line breaks may be used between labels.  For a **single** parameter, this also works: parameterLabels = "sampleParameter".
+* As shown above, the syntax for multiple parameters is: parameterLabels = {"labelOne", "labelTwo"}.  Line breaks may be used between labels.  For a **single** parameter, this also works: parameterLabels = "sampleParameter".
 * Parameter labels do **not** need to match the actual parameter names.
 * If the **number** of parameter labels does not match the actual number of parameters, **all** custom label(s) will be ignored. Instead the myBlock will show the default label, the **parameter type**.
 
