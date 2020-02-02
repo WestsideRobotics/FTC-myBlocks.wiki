@@ -119,15 +119,17 @@ After editing (and "Build") in Java, the using Op Mode must be **re-opened** fro
 
 In this Example #2b the parameters are not functional.  They simply demonstrate the range of types (numeric, text and Boolean), and the ability to display a **parameter label** that's different than the actual parameter name in the method's signature.
 
-Obviously the four **tooltips** don't all appear at the same time; each appears with a mouseover. The myBlock tooltip (at lower left) is custom, the socket tooltips (at right) are auto-generated based on parameter type.
+Obviously the four **tooltips** don't all appear at the same time; each appears with a mouseover. The myBlock tooltip (at lower left) is custom, the socket tooltips (at right) are auto-generated based on parameter type.  If a custom tooltip is not specified, the default tooltip will name the method, its enclosing class, and return type.
 
 Other notes on annotations:
 * The optional annotation features may appear in **any order**, separated by commas.
 * A comment and tooltip must each be entered on a **single line**, no line breaks.  The long comment text shown above is 'rolled over' only for display here.
 * The comment text **can be edited** in the Blocks Op Mode.
+* The blue question-mark Comment icon will appear only if a custom comment is specified.  Can be added/removed by the user.
 * As shown above, the syntax for multiple parameters is: parameterLabels = {"labelOne", "labelTwo"}.  Line breaks may be used between labels.  For a **single** parameter, this also works: parameterLabels = "sampleParameter".
 * Parameter labels do **not** need to match the actual parameter names.
 * If the **number** of parameter labels does not match the actual number of parameters, **all** custom label(s) will be ignored. Instead the myBlock will show the default label, the **parameter type**.
+* Maximum of 21 myBlock parameters (!).
 
 As with the previous Example #2a, this myBlock's Java code ([posted here](https://github.com/WestsideRobotics/FTC-myBlocks/blob/master/MyBlock_batteryVoltage_v04_OBJ.java)) was developed entirely in OnBot Java.  This is encouraging for FTC robotics programs not using Android Studio, for reasons including inability to install software on school computers.
 
