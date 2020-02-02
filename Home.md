@@ -71,7 +71,7 @@ J. The FTC community might ultimately benefit from a curated repo (Blocks Store)
 
 ***
 
-Update: as of Jan. 29, 2020 myBlocks have new optional features: a custom **comment balloon**, a custom **tooltip**, and custom **parameter labels**.
+Update: as of Jan. 29, 2020 myBlocks have new optional features: a custom **comment balloon**, a custom **tooltip**, and custom **parameter labels**.  See [below](https://github.com/WestsideRobotics/FTC-myBlocks/wiki#real-example-2b---robot-battery-voltage-with-parameters) for more details.
 
 <p align="center">[[/images/0012-BlockWithBenefits_v01.png|myBlock with new features]]<p>
 
@@ -105,7 +105,7 @@ Unlike the previous Example #1, the Java code ([posted here](https://github.com/
 
 # Real Example #2b - Robot Battery Voltage, with parameters
 
-As of Jan. 29 2020, myBlocks now have valuable optional features: a custom **comment balloon**, a custom **tooltip**, and custom **parameter labels**.  This example #2b re-works the above getVoltage() method with streamlined code and a demonstration of the new features.
+As of Jan. 29 2020, myBlocks now have valuable optional features: a custom **comment balloon**, a custom **tooltip**, and custom **parameter labels**.  This Example #2b re-works the above getVoltage() method with streamlined code and a demonstration of the new features.
 
 <p align="center">[[/images/0160-batteryVoltage_v4.png|battery voltage v4]]<p>
 
