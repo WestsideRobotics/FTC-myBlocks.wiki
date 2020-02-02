@@ -111,11 +111,11 @@ As of Jan. 29 2020, myBlocks now have valuable optional features: a custom **com
 
 Creation of a myBlock is now done with the annotation **@ExportToBlocks** immediately preceding the method.  The optional new features may be listed in parentheses as shown above.
 
-For myBlock publication, the **Java class** name can be short and generic such as MyBlocks or Utilities.  It would contain many or all myBlocks to be available in an Op Mode, not just one myBlock per this Example #2b.
+For myBlock publication, the **Java class** name can be short and generic such as MyBlocks or Utilities.  It would contain many or all myBlocks to be available in an Op Mode, not just one myBlock per this Example #2b.  That class must be public and static, must not be abstract, and must be in a class in the org.firstinspires.ftc.teamcode package.
 
 As shown above, the myBlocks Java class can extend a convenient new class called **BlocksOpModeCompanion**.  Do this if any of the Java methods will use these objects: OpMode, LinearOpMode, hardwareMap, telemetry, gamepad1, or gamepad2.  (They probably will!)  Otherwise they can be declared manually in each method, as shown above in [Simple Examples](https://github.com/WestsideRobotics/FTC-myBlocks/wiki#simple-examples).
 
-After editing (and "Build") in Java, the using Op Mode must be **re-opened** from the Blocks menu.  Replace the old myBlock with the edited version.
+After editing (and "Build") in Java, the using Op Mode must usually be **re-opened** from the Blocks menu.  Replace the old myBlock with the edited version.  Minor internal edits don't all require this, but it's a good habit.
 
 In this Example #2b the parameters are not functional.  They simply demonstrate the range of types (numeric, text and Boolean), and the ability to display a **parameter label** that's different than the actual parameter name in the method's signature.
 
