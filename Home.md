@@ -136,6 +136,7 @@ As with the previous Example #2a, this myBlock's Java code ([posted here](https:
 ***
 
 Next: test myBlock inputs and outputs.
+2-2-2020 update - having a problem with parameters of type String.
 
 Next next: myBlock to set a variable from the gamepad.  Note: can be done with regular Blocks.
 
