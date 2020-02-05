@@ -148,9 +148,11 @@ _Note: could telemetry.speak have a myBlock equivalent of AndroidTextToSpeech.is
 
 **2/5/20 update:** all works in **Android Studio**.  Copied the Java code from OnBot Java directly into Android Studio; compiled and installed fine, the myBlock works the same.
 
-Next: myBlock for read/write access to a file?
+Next: test hardwareMap, how to use motors etc.
 
-Next next: myBlock to set a variable from the gamepad.  Note: can be done with regular Blocks.
+Future project: myBlock for read/write access to a file?
+
+Maybe: myBlock to set a variable from the gamepad.  Note: can be done with regular Blocks.
 
 <p><i>Testing corrections and comments to westsiderobotics@verizon.net</i><p>
 
