@@ -134,7 +134,7 @@ Other notes on annotations:
 As with the previous Example #2a, this myBlock's Java code ([posted here](https://github.com/WestsideRobotics/FTC-myBlocks/blob/master/MyBlock_batteryVoltage_v04_OBJ.java)) was developed entirely in OnBot Java.  This is encouraging for FTC robotics programs not using Android Studio, for reasons including school computers that prevent software installation.
 
 ***
-# Example myBlock: saySomething
+# Example #3: saySomething
 
 This (silly) example, in several versions, was used for testing various **Java types** for myBlock parameters and returned values.  All worked fine.  If a robot operator presses the A or B gamepad button as specified by the myBlock parameters, the DS phone gives an audio prompt.
 
@@ -146,8 +146,7 @@ Using **sleep()** is discouraged but popular with new programmers coming from Bl
 
 _Note: could telemetry.speak have a myBlock equivalent of AndroidTextToSpeech.isSpeaking()?_
 
-
-Current as of 2/5/20: test myBlocks in Android Studio.
+**2/5/20 update:** all works in **Android Studio**.  Copied the Java code from OnBot Java directly into Android Studio; compiled and installed fine, the myBlock works the same.
 
 Next: myBlock for read/write access to a file?
 
