@@ -135,8 +135,9 @@ As with the previous Example #2a, this myBlock's Java code ([posted here](https:
 
 ***
 
-Next: test myBlock inputs and outputs.
-2-2-2020 update - having a problem with parameters of type String.
+Current as of 2/5/20: testing myBlock inputs and outputs.
+
+Next: myBlock for read/write access to a file?
 
 Next next: myBlock to set a variable from the gamepad.  Note: can be done with regular Blocks.
 
