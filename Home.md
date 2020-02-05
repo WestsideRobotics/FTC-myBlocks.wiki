@@ -142,7 +142,7 @@ This (silly) example, in several versions, was used for testing various **Java t
 
 Its Java code is [posted here](https://github.com/WestsideRobotics/FTC-myBlocks/blob/master/MyBlocks_v07_testing.java).  Had a sharp reminder of Java 101: unlike primitive types, Strings must be compared with **Object.equals()** rather than **==**.
 
-Using **sleep()** is discouraged but popular with new programmers coming from Blocks.  Tried and failed to use a simple call to sleep() in a myBlock, even with various attempts to invoke its class LinearOpMode.  Got it working but not simply; see the posted code.  Surely there's a better way.  In this example myBlock, sleep() was used to make the audio prompt uninterruptible (for 1 of the 4 options).
+Using **sleep()** is discouraged but popular with new programmers coming from Blocks.  Tried and failed to use a simple call to sleep() in a myBlock, even with various attempts to invoke its class LinearOpMode.  Got it working but not simply; see the posted code.  Anyway it's better to use timers.  In this example myBlock, sleep() was used to make the audio prompt uninterruptible (for 1 of the 4 options).
 
 _Note: could telemetry.speak have a myBlock equivalent of AndroidTextToSpeech.isSpeaking()?_
 
