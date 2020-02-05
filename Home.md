@@ -134,8 +134,20 @@ Other notes on annotations:
 As with the previous Example #2a, this myBlock's Java code ([posted here](https://github.com/WestsideRobotics/FTC-myBlocks/blob/master/MyBlock_batteryVoltage_v04_OBJ.java)) was developed entirely in OnBot Java.  This is encouraging for FTC robotics programs not using Android Studio, for reasons including school computers that prevent software installation.
 
 ***
+# Example myBlock: saySomething
 
-Current as of 2/5/20: testing myBlock inputs and outputs, with OBJ and Android Studio.
+This (silly) example, in several versions, was used for testing various **Java types** for myBlock parameters and returned values.  All worked fine.  If a robot operator presses the A or B gamepad button as specified by the myBlock parameters, the DS phone gives an audio prompt.
+
+<p align="center">[[/images/0200-saySomething_v07.png|saySomething v07]]<p>
+
+Its Java code is [posted here](https://github.com/WestsideRobotics/FTC-myBlocks/blob/master/MyBlocks_v07_testing.java).  Had a sharp reminder of Java 101: unlike primitive types, Strings must be compared with **Object.equals()** rather than **==**.
+
+Using **sleep()** is discouraged but popular with new programmers coming from Blocks.  Tried and failed to use a simple call to sleep() in a myBlock, even with various attempts to invoke its class LinearOpMode.  Got it working but not simply; see the posted code.  Surely there's a better way.  In this example myBlock, sleep() was used to make the audio prompt uninterruptible (for 1 of the 4 options).
+
+_Note: could telemetry.speak have a myBlock equivalent of AndroidTextToSpeech.isSpeaking()?_
+
+
+Current as of 2/5/20: test myBlocks in Android Studio.
 
 Next: myBlock for read/write access to a file?
 
