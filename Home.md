@@ -146,7 +146,7 @@ Using **sleep()** is discouraged but popular with new programmers coming from Bl
 
 _Note: could telemetry.speak have a myBlock equivalent of AndroidTextToSpeech.isSpeaking()?_
 
-**2/5/20 update:** all works in **Android Studio**.  Copied the Java code from OnBot Java directly into Android Studio; compiled and installed fine, the myBlock works the same.
+**2/5/20 update:** all works in **Android Studio**.  Copied the v07 Java code from OnBot Java directly into Android Studio; compiled and installed fine, the myBlock works the same.  Also made a [v08 standalone](https://github.com/WestsideRobotics/FTC-myBlocks/blob/master/MyBlocks_v08_testing_standalone.java) (void) myBlock that **calls a non-myBlock method** in the same class; works fine.
 
 Next: test hardwareMap, how to use motors etc.
 
