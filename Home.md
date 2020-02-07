@@ -113,7 +113,7 @@ Creation of a myBlock is now done with the annotation **@ExportToBlocks** immedi
 
 For myBlock publication, the **Java class** name can be short and generic such as MyBlocks or Utilities.  It would contain many or all myBlocks to be available in an Op Mode, not just one myBlock per this Example #2b.  That class must be public and static, must not be abstract, and must be in a class in the org.firstinspires.ftc.teamcode package.
 
-As shown above, the myBlocks Java class can extend a convenient new class called **BlocksOpModeCompanion**.  Do this if any of the Java methods will use these objects: OpMode, LinearOpMode, hardwareMap, telemetry, gamepad1, or gamepad2.  (They probably will!)  Otherwise they can be declared manually in each method, as shown above in [Simple Examples](https://github.com/WestsideRobotics/FTC-myBlocks/wiki#simple-examples).
+As shown above, the myBlocks Java class can extend a convenient new class called **BlocksOpModeCompanion**.  Do this if any of the Java methods will use these objects: opMode, linearOpMode, hardwareMap, telemetry, gamepad1, or gamepad2.  (They probably will!)  Otherwise they can be declared manually in each method, as shown above in [Simple Examples](https://github.com/WestsideRobotics/FTC-myBlocks/wiki#simple-examples).
 
 After editing (and "Build") in Java, the using Op Mode must usually be **re-opened** from the Blocks menu.  Replace the old myBlock with the edited version.  Minor internal edits don't all require this, but it's a good habit.
 
