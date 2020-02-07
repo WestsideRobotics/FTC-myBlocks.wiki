@@ -157,7 +157,9 @@ This myBlock tests **linearOpMode** and **hardwareMap**, namely how to access co
 
 In this simple example ([v09 code is here](https://github.com/WestsideRobotics/FTC-myBlocks/blob/master/MyBlocks_v09_hardwareMap_OBJ.java)), using hardwareMap requires the Java student developer to already know the **name** of the device in the configuration file.  Conversely, the myBlock could tell the end user what name must be used in the config file.  Perhaps the end user could specify the device name as a myBlock parameter -- will try this next.
 
-This v09 example also correctly uses **linearOpMode.sleep()**.  The myBlock does **not** accomplish anything that couldn't be done with regular Blocks.
+This v09 example also correctly uses **linearOpMode.sleep()**.
+
+Note: This myBlock does **not** accomplish anything that couldn't be done with regular Blocks.  It's an open question whether myBlocks will also be used as a 'tidy' replacement for Functions.
 
 <p>
 <p>Future project: myBlock for read/write access to a file?
