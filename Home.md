@@ -148,16 +148,19 @@ _Note: could telemetry.speak have a myBlock equivalent of AndroidTextToSpeech.is
 
 **2/5/20 update:** all works in **Android Studio**.  Copied the v07 Java code from OnBot Java directly into Android Studio; compiled and installed fine, the myBlock works the same.  Also made a [v08 standalone](https://github.com/WestsideRobotics/FTC-myBlocks/blob/master/MyBlocks_v08_testing_standalone.java) (void) myBlock that **calls a non-myBlock method** in the same class; works fine.
 
-**2/6/20 update:** Here is a myBlock that tests hardwareMap (had previously tested linearOpMode, telemetry and gamepads).  
+***
+# Example #4: wiggleServo
+
+This myBlock tests **linearOpMode** and **hardwareMap**, namely how to access configured motors, servos, sensors, etc.  Previous example myBlocks had tested telemetry and gamepads.  
 
 <p align="center">[[/images/0210-wiggleServo_v09.png|wiggleServo v09]]<p>
 
-In this simple example [v09 code is here](https://github.com/WestsideRobotics/FTC-myBlocks/blob/master/MyBlocks_v09_hardwareMap_OBJ.java), using hardwareMap requires the Java student developer to already know the name of the device in the configuration file.  Conversely, the myBlock could tell the end user what name must be used in the config file.  Perhaps the end user could specify the device name as a myBlock parameter -- will try this next.
+In this simple example ([v09 code is here](https://github.com/WestsideRobotics/FTC-myBlocks/blob/master/MyBlocks_v09_hardwareMap_OBJ.java)), using hardwareMap requires the Java student developer to already know the **name** of the device in the configuration file.  Conversely, the myBlock could tell the end user what name must be used in the config file.  Perhaps the end user could specify the device name as a myBlock parameter -- will try this next.
 
-This v09 example also correctly uses linearOpMode.sleep().
+This v09 example also correctly uses **linearOpMode.sleep()**.  The myBlock does **not** accomplish anything that couldn't be done with regular Blocks.
 
 <p>
-Future project: myBlock for read/write access to a file?
+<p>Future project: myBlock for read/write access to a file?
 
 Maybe: myBlock to set a variable from the gamepad.  Note: can be done with regular Blocks.
 
