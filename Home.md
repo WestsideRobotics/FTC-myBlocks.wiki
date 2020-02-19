@@ -149,7 +149,7 @@ _Note: could telemetry.speak have a myBlock equivalent of AndroidTextToSpeech.is
 **2/5/20 update:** all works in **Android Studio**.  Copied the v07 Java code from OnBot Java directly into Android Studio; compiled and installed fine, the myBlock works the same.  Also made a [v08 standalone](https://github.com/WestsideRobotics/FTC-myBlocks/blob/master/MyBlocks_v08_testing_standalone.java) (void) myBlock that **calls a non-myBlock method** in the same class; works fine.
 
 ***
-# Example #4: wiggleServo
+# Example #4a: wiggleServo
 
 This myBlock tests **linearOpMode** and **hardwareMap**, namely how to access configured motors, servos, sensors, etc.  Previous example myBlocks had tested telemetry and gamepads.  
 
@@ -161,8 +161,22 @@ This v09 example also correctly uses **linearOpMode.sleep()**.
 
 Note: This myBlock does **not** accomplish anything that couldn't be done with regular Blocks.  It's an open question whether myBlocks will also be used as a 'tidy' replacement for Functions.
 
-<p>
-<p>Future project: myBlock for read/write access to a file?
+***
+# Example #4b: wiggle a **specified** Servo
+
+For this myBlock, the Blocks end-user **specifies which Servo** to operate. Unlike the previous Example #4a, this myBlock Java method does **not** have the device name hard-coded.
+
+<p align="center">[[/images/0220-wiggleServo_v10.png|wiggleServo v10]]<p>
+
+The device name must match the configuration file.  Not quite as convenient as a drop-down list, but the name is easily retyped from any other drop-down list in the same Blocks session.  No need to consult the DS phone's config menu.
+
+The Java code for this ([v10 posted here](https://github.com/WestsideRobotics/FTC-myBlocks/blob/master/MyBlocks_v10_hardwareMap_OBJ.java)) was super easy.  The hardwareMap declaration was moved inside the method, to receive the device name as a String parameter.  No manipulation of the String was needed.
+
+This feature may lead to a family of separate myBlocks to interact with 1 device, 2 devices, etc.  A generic alternate could be a single myBlock to interact with, say, up to 4 DC motors.  The Java method would process only those DC motors with a filled-in parameter name.
+
+***
+
+Future project: myBlock for read/write access to a file?
 
 Maybe: myBlock to set a variable from the gamepad.  Note: can be done with regular Blocks.
 
