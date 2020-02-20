@@ -190,9 +190,9 @@ This companion myBlock can later **read** that value from the same file.
 
 These simple examples ([Java code here](https://github.com/WestsideRobotics/FTC-myBlocks/blob/master/MyBlocks_fileAccess_v02_OBJ.java)) support only a single value per filename.  Better versions would allow multiple values and data types.
 
-The file and its data exist apart from the FTC apps and Op Modes.  Thus read and write actions can happen in **different Op Modes** (tested successfully), allowing Autonomous to pass information to TeleOp.
+The file and its data exist apart from the FTC apps and Op Modes.  Write and read actions can happen in **different Op Modes** (tested successfully), allowing Autonomous to pass information to TeleOp.
 
-Another example: a special **set-up Op Mode** could allow choosing an autonomous strategy and adjusting key parameters.  The robot could then be idle for a long time, even turned off.  When the match begins, the Autonomous Op Mode would read those settings and implement the chosen/adjusted actions.
+Another example: a special **set-up Op Mode** could allow gamepad input to choose an autonomous strategy and adjust key parameters.  The robot could then be idle for a long time, even turned off.  When the match begins, the Autonomous Op Mode would read those settings and implement the chosen/adjusted actions.
 
 Also: a **dedicated log file** could report key sensor data in a custom format, with optional time-stamps.  For program development and debugging, this could be more efficient than working with the large standard logs.
 
@@ -200,11 +200,11 @@ Also: a **dedicated log file** could report key sensor data in a custom format, 
 
 Ideas for other useful myBlocks:
 
-1. Set one or more variable from the gamepad.  This can be done with regular Blocks, but a proper user interface would require multiple long and complex Functions.
+1. Set one or more program variables from the gamepad.  This can be done with regular Blocks, but a good user interface would require multiple long and complex Functions.
 
-2. Driving actions with multiple sensor controls.  For example, gyro-based steering towards a vision target.  Or Run_To-Position while following a line.
+2. Driving actions with multiple sensor controls.  For example, gyro-based steering towards a vision target.  Or Run_To-Position while following a line. A myBlock could provide complex controls to Blocks users.
 
-3. Using elements of third-party libraries such as FTCLib, Road Runner, EasyOpenCV, OpenFTC, [DogeCV](https://github.com/FIRST-Tech-Challenge/ftc_sdk/pull/1859#issue-347292442) and many others.
+3. Providing access to third-party libraries such as FTCLib, Road Runner, EasyOpenCV, OpenFTC, [DogeCV](https://github.com/FIRST-Tech-Challenge/ftc_sdk/pull/1859#issue-347292442) and many others.
 
 <p>
 .
