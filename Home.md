@@ -202,7 +202,7 @@ Ideas for other useful myBlocks:
 
 1. Set one or more program variables from the gamepad.  This can be done with regular Blocks, but a good user interface would require multiple long and complex Functions.
 
-2. Driving actions with multiple sensor controls.  For example, gyro-based steering towards a distance goal (ultrasonic or vision target).  Or Run_To-Position while following a line.  A myBlock can provide Blocks users with controls previously considered too complex.
+2. Driving actions with multiple sensor controls.  For example, gyro-based steering towards a distance goal (ultrasonic or vision target).  Or Run_To_Position while following a line.  A myBlock can provide Blocks users with controls previously considered too complex.
 
 3. Providing access to third-party libraries such as FTCLib, Road Runner, EasyOpenCV, OpenFTC, [DogeCV](https://github.com/FIRST-Tech-Challenge/ftc_sdk/pull/1859#issue-347292442) and many others.
 
