@@ -190,7 +190,7 @@ This companion myBlock can later **read** that value from the same file.
 
 These simple examples ([Java code here](https://github.com/WestsideRobotics/FTC-myBlocks/blob/master/MyBlocks_fileAccess_v02_OBJ.java)) support only a single value per filename.  Better versions would allow multiple values and data types.
 
-The file and its data exist apart from the FTC apps and Op Modes.  Thus read and write actions can happen in **different Op Modes**, allowing Autonomous to pass information to TeleOp.
+The file and its data exist apart from the FTC apps and Op Modes.  Thus read and write actions can happen in **different Op Modes** (tested successfully), allowing Autonomous to pass information to TeleOp.
 
 Another example: a special **set-up Op Mode** could allow choosing an autonomous strategy and adjusting key parameters.  The robot could then be idle for a long time, even turned off.  When the match begins, the Autonomous Op Mode would read those settings and implement the chosen/adjusted actions.
 
