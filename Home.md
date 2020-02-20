@@ -162,7 +162,7 @@ This v09 example also correctly uses **linearOpMode.sleep()**.
 Note: This myBlock does **not** accomplish anything that couldn't be done with regular Blocks.  It's an open question whether myBlocks will also be used as a 'tidy' replacement for Functions.
 
 ***
-# Example #4b: wiggle a **specified** Servo
+# Example #4b: Wiggle a **specified** Servo
 
 For this myBlock, the Blocks end-user **specifies which Servo** to operate. Unlike the previous Example #4a, this myBlock Java method does **not** have the device name hard-coded.
 
@@ -176,9 +176,34 @@ This feature may lead to a family of separate myBlocks to interact with 1 device
 
 ***
 
-Future project: myBlock for read/write access to a file?
+# Example #5: Read/Write File Access
 
-Maybe: myBlock to set a variable from the gamepad.  Note: can be done with regular Blocks.
+The current version of regular Blocks does not provide **read/write access to an external file**, other than writing entries to the Log file.  File access has been a useful capability available only to Java programmers.  Now it can be done with myBlocks.
+
+This myBlock **writes** a numeric value to a specified filename.
+
+<p align="center">[[/images/0300-writeToFile_v02.png|writeToFile v02]]<p>
+
+This companion myBlock can later **read** that value from the same file.
+
+<p align="center">[[/images/0310-readFromFile_v02.png|readFromFile v02]]<p>
+
+These simple examples ([Java code here](https://github.com/WestsideRobotics/FTC-myBlocks/blob/master/MyBlocks_fileAccess_v02_OBJ.java)) support only a single value per filename.  Better examples would allow multiple values and data types.
+
+The file and its data exist apart from the FTC apps and Op Modes.  The read and write actions can happen in **different Op Modes**, allowing Autonomous to pass information to TeleOp.
+
+Another example: a special set-up Op Mode could choose an autonomous strategy and adjust key parameters.  The robot could then be idle for a long time, even turned off.  When the match begins, the Autonomous Op Mode would read those settings and implement the chosen strategy with its recent settings.
+
+***
+
+Ideas for other useful myBlocks:
+
+1. Set one or more variable from the gamepad.  This can be done with regular Blocks, but a proper user interface would require multiple long and complex Functions.
+
+2. Driving actions with multiple sensor controls.  For example, gyro-based steering towards a vision target.  Or Run_To-Position while following a line.
+
+3. Using elements of third-party libraries such as 
+
 
 <p><i>Testing corrections and comments to westsiderobotics@verizon.net</i><p>
 
