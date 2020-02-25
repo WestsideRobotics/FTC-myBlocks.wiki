@@ -206,6 +206,8 @@ Ideas for other useful myBlocks:
 
 3. Providing access to third-party libraries such as FTCLib, Road Runner, EasyOpenCV, OpenFTC, [DogeCV](https://github.com/FIRST-Tech-Challenge/ftc_sdk/pull/1859#issue-347292442) and many others.
 
+4. Control the LED flashlight on the RC phone.
+
 <p>
 .
 <p>
