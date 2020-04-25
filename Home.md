@@ -210,6 +210,17 @@ Ideas for other useful myBlocks:
 
 <p>
 .
+
+Notes added 4-25-20, from Liz Looney:
+
+I have a few suggestions to reduce the overhead.
+
+Limit the number of parameters. If you have a method that needs something and that something doesn't change, consider having a initialize method that you call once at the start of the opmode. The initialize method can store stuff so you don't have to pass it over and over later on.
+
+Limit the number of calls. Calling a single method that does 5 things has less overhead than calling 5 methods that each do one thing.
+<p>
+.
+
 <p>
 
 <p><i>Testing corrections and comments to westsiderobotics@verizon.net</i><p>
